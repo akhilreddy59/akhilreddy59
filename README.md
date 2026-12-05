@@ -26,4 +26,4 @@ Also built: an email-to-Notion automation and voice AI pipelines in n8n.
 
 ### Contact
 
-Open to Full-stack and AI opportunities. The best way to reach me is [akhilkumarreddy2006@gmail.com](mailto:akhilkumarreddy2006@gmail.com).
+Open to Full-stack and AI opportunities. The best way to reach me is [akhilkumarreddy2006@gmail.com](mailto:akhilkumarreddy2006@gmail.com). or [akhilreddy92006@gmail.com](mailto:akhilreddy92006@gmail.com). 
